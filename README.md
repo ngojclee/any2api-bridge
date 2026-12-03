@@ -5,8 +5,8 @@
 **CLIProxyAPI plugin for signed identity propagation, direct provider account management, and executor bridging to `agy2api` / `gpt2api`.**
 
 [![Go](https://img.shields.io/badge/Go-1.26%20CGO%20Plugin-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
-[![Release](https://img.shields.io/badge/Release-v0.3.0-blue?style=flat-square)](https://github.com/ngojclee/any2api-bridge/releases)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](#license)
+[![Release](https://img.shields.io/github/v/release/ngojclee/any2api-bridge?style=flat-square&color=2563eb)](https://github.com/ngojclee/any2api-bridge/releases)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 
 </div>
 
@@ -97,7 +97,7 @@ plugins:
   configs:
     any2api-bridge:
       executor_enabled: true
-      executor_provider: ln.Antigravity
+      executor_provider: my-antigravity
       model_namespace: "spike."   # empty "" after disabling original provider
 ```
 
